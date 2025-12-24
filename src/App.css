@@ -1,1 +1,28 @@
 /* Add your custom css here */
+.app {
+  margin-top: 20px;
+  margin-bottom: 30px;
+}
+
+.tagline {
+  margin-top: 10px;
+}
+
+.denom {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.denom-name {
+  font-weight: 700;
+}
+
+.denom-value {
+  font-size: 22px;
+  margin-top: 6px;
+}
+
+.small-note {
+  margin-top: 10px;
+  margin-bottom: 0;
+}
